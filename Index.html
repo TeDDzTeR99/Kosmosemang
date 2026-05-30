@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kosmosemang</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="gameArea">
+        
+        <div id="player" class="player-unit">
+            <div class="hp-bar">
+                <div id="playerHp" class="hp-fill"></div>
+            </div>
+            <div id="hpText">HP: 100 / 100</div>
+            <div id="livesText">Lives: 3</div>
+            <img src="Images/Ship_Player.svg" class="unit-img" alt="Player ship">
+        </div>
+
+        
+        <div id="gameOverScreen" class="overlay-screen">Game Over</div>
+
+        
+        <div id="victoryScreen" class="overlay-screen">Victory!</div>
+    </div>
+
+    <div id="controls">
+        <button id="resetBtn">Reset</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
